@@ -1,3 +1,5 @@
 sprint,start,end,state,scope_points,completed_points,completed_items,completion_pct
 sprint1,2026-09-07,2026-09-27,closed,26,26,7,100
-sprint2,2026-09-28,2026-10-18,open,20,20,7,100
+sprint2,2026-09-28,2026-10-18,closed,20,20,7,100
+sprint3,2026-10-19,2026-11-08,closed,51,51,17,100
+sprint4,2026-11-09,2026-11-29,open,29,24,7,83
